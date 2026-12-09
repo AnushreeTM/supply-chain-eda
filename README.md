@@ -37,7 +37,7 @@ The dataset is not included in this repo because of its size. Download it from t
 ![Delivery status](images/delivery_status.png)
 
 ### Late Delivery by Shipping Mode
-![Late delivery by shipping mode](images/late_by_shipping_mode.png)
+![Late delivery by shipping mode-2](images/late_by_shipping_mode.png)
 
 ### Sales by Market
 ![Sales by market](images/sales_by_market.png)
@@ -66,13 +66,13 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
     ├── README.md
     ├── requirements.txt
     ├── images/
-    └── notebooks/
+    └── notebook/
         └── 01_EDA.ipynb
 
 ## How to Run
 
 1. Download the dataset from the Kaggle link above
-2. Open `notebooks/01_EDA.ipynb` in Google Colab (use the "Open in Colab" button)
+2. Open `notebook/01_EDA.ipynb` in Google Colab (use the "Open in Colab" button)
 3. Upload `DataCoSupplyChainDataset.csv` using the Files panel
 4. Click **Runtime → Run all**
 
